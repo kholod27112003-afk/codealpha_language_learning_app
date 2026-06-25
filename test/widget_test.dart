@@ -7,13 +7,13 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:language_learning_app/app.dart';
 
-import 'package:codealpha_language_learning_app/main.dart';
 
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {
     // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+    await tester.pumpWidget(const LanguageLearningApp());
 
     // Verify that our counter starts at 0.
     expect(find.text('0'), findsOneWidget);
